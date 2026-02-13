@@ -1,0 +1,20 @@
+{
+  "name": "cypress_ceiia",
+  "version": "1.0.0",
+  "description": "Testes automatizados para o site CEIIA com Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:headless": "cypress run --headless",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox"
+  },
+  "keywords": ["cypress", "testing", "e2e", "ceiia"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^13.6.1"
+  }
+}
